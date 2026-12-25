@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/hioraeriska/kitchenperf-v5/rank.svg)
 ![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/hioraeriska/kitchenperf-v5/reward.svg)
 
-Bounty: https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2
+[Bounty page](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
 
 Original inspired-by kitchen perfumery formula for the make.fun bounty
 `u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2`.
