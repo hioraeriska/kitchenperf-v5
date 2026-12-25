@@ -1,8 +1,10 @@
 # Creamy Santal, Kitchen Batch
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![paid Top 5](https://img.shields.io/badge/paid-Top%205-green)
-![prize $2.03](https://img.shields.io/badge/prize-%242.03-orange)
+![make.fun](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)
+![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/hioraeriska/kitchenperf-v5/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/hioraeriska/kitchenperf-v5/reward.svg)
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2
 
 Original inspired-by kitchen perfumery formula for the make.fun bounty
 `u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2`.
